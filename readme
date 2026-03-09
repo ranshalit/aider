@@ -1,0 +1,41 @@
+	sudo npm install -g @github/copilot
+
+    1  curl -fsSL https://ollama.com/install.sh | sh
+● # 1) Start Ollama server
+   OLLAMA_HOST=127.0.0.1:11434 ollama serve
+   
+   # from another shell:
+ 	2) Pull the model (one-time)
+	   ollama pull gpt-oss:20b
+   
+	   # 3) Run the model
+	   ollama run gpt-oss:20b
+   
+   # 4) (Optional) Quick non-interactive prompt
+   ollama run gpt-oss:20b "Reply with exactly: READY"
+
+     export OLLAMA_API_BASE=http://127.0.0.1:11434
+     ollama list
+                   will show:
+		NAME           ID              SIZE     MODIFIED           
+		gpt-oss:20b    17052f91a42e    13 GB    About a minute ago    
+		ranshal@D-P-RANSHAL-L-RF:~/project/chatbots$ aider 
+
+    and start with:
+          aider --model ollama_chat/gpt-oss:20b	
+    7  sudo apt update
+    8  sudo apt install nvidia-driver-590-open
+    9  sudo reboot
+   
+   21  sudo apt update
+   22  sudo apt install git python3 python3-pip python3-venv -y
+   
+   43  sudo apt install python3
+   44  python3 -m pip install aider-install
+   45  pip install --upgrade pip
+   46  pip install -r requirements.txt
+   47  python -m aider --help
+   50  pip install --user .
+   52  export PATH=$PATH:/home/ranshal/.local/bin
+   53  aider --help
+
